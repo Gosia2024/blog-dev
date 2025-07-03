@@ -115,4 +115,62 @@ To deploy the site using **NGINX and Docker**, follow the standard approach:
 For a complete guide, refer to the official Docusaurus + Docker deployment documentation or create a custom `Dockerfile` using NGINX.
 
 ---
+Oczywiście! Poniżej masz zaktualizowaną sekcję **Quickstart** do swojego `README.md`, z uwzględnieniem obu opcji: `npm` i `pnpm`.
+
+---
+
+
+
+## 🚀 Quickstart
+
+### 🔧 Prerequisites
+
+- Node.js (v16 lub nowszy)
+- pnpm (zalecane) lub npm
+- Docker (tylko jeśli wdrażasz przez NGINX)
+
+---
+
+### 🛠 Instalacja
+
+Wejdź do folderu projektu:
+
+```bash
+cd dev-blog-template
+````
+
+Zainstaluj zależności:
+
+```bash
+pnpm install
+```
+
+Jeśli nie masz `pnpm`, użyj:
+
+```bash
+npm install
+```
+
+---
+
+### 🧪 Uruchomienie lokalne
+
+```bash
+pnpm start
+```
+
+lub (jeśli używasz npm):
+
+```bash
+npm run start
+```
+
+Ta komenda uruchamia lokalny serwer developerski i automatycznie otwiera stronę w przeglądarce. Większość zmian jest widoczna od razu, bez restartowania serwera.
+
+```
+
+---
+
+
+
 
