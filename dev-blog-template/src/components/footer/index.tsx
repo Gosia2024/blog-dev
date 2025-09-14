@@ -1,3 +1,3 @@
 export default function Footer() {
-  return <footer>Footer section</footer>;
+  return <footer id="footer">Footer section</footer>;
 }

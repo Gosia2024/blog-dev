@@ -1,50 +1,62 @@
 .header {
-  position: relative; /* needed for ::after positioning */
+  position: relative;
+  height: 120px;            /* wysokość menu */
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 🔹 wideo w tle */
+.videoBg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  
+}
+
+/* 🔹 zawartość na wierzchu */
+.content {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background-color: #4f4352;
-  padding: 1rem 2rem;
+  width: 100%;
+  padding: 0 2rem;
+  color: white;
 }
 
-
-
 .brand {
-  /* Align logo and title text next to each other */
   display: flex;
   align-items: center;
 }
 
 .logo {
-  height: 90px;
+  height: 60px;
   margin-right: 1rem;
 }
 
 .title {
-  color: white;
+  font-size: 1.5rem;
   font-weight: bold;
-  font-size: 1.3rem;
 }
 
 .nav {
-  /* Center navigation links in the header */
-  flex: 1; /* allows nav to expand between brand and right section */
   display: flex;
-  justify-content: center; /* centers the links */
-  gap: 2rem; /* space between links */
+  gap: 2rem;
 }
 
 .nav a {
   color: white;
   text-decoration: none;
   font-weight: bold;
-  font-size: 1.1rem;
 }
 
 .nav a:hover {
   text-decoration: underline;
-}
-
-.right {
-  /* Placeholder if you want to add something on the right side later */
 }
