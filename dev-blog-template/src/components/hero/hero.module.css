@@ -1,0 +1,17 @@
+.hero {
+  background-color: rgba(25, 8, 29, 0.4); /* półprzezroczysty fiolet */
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+  border-radius: 12px;
+}
+.hero {
+  background-color: rgba(25, 8, 29, 0.4); /* półprzezroczysty fiolet */
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+  border-radius: 12px;
+
+  /* ✨ biała linia świecąca pod spodem */
+  box-shadow: 0 8px 25px -5px rgba(255, 255, 255, 0.9);
+}

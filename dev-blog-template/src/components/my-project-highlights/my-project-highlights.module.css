@@ -1,0 +1,139 @@
+.projects {
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+/* Kontener karty */
+.card {
+  perspective: 1000px; /* potrzebne do efektu 3D */
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  padding-top: 120%; /* proporcje kwadratu */
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+.card:hover .cardInner {
+  transform: rotateY(180deg);
+}
+
+/* Obie strony */
+.cardFront,
+.cardBack {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  background: white;
+}
+
+.cardFront .icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.cardBack {
+  transform: rotateY(180deg);
+  background: #4f4352;
+  color: white;
+}
+
+.cardBack a {
+  margin-top: 1rem;
+  color: white;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+
+.projects {
+  padding: 4rem 2rem;
+  background: #f8f9fa;
+  text-align: center;
+}
+
+.grid {
+  margin-top: 2.5rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+/* Kontener karty */
+.card {
+  perspective: 1000px; /* potrzebne do efektu 3D */
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  padding-top: 120%; /* proporcje kwadratu */
+  transform-style: preserve-3d;
+  transition: transform 0.8s;
+}
+
+.card:hover .cardInner {
+  transform: rotateY(180deg);
+}
+
+/* Obie strony */
+.cardFront,
+.cardBack {
+  position: absolute;
+  top: 0; 
+  left: 0;
+  width: 100%; 
+  height: 100%;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: white;
+  transition: box-shadow 0.3s ease;
+  
+  /* 🔴 stały czerwony rozmyty cień */
+  box-shadow: 0 4px 18px rgba(255, 0, 0, 0.25);
+}
+
+.card:hover .cardFront,
+.card:hover .cardBack {
+  /* 🔴 mocniejszy cień przy hover */
+  box-shadow: 0 6px 28px rgba(255, 0, 0, 0.35);
+}
+
+.cardFront .icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+
+.cardBack {
+  transform: rotateY(180deg);
+  background: #4f4352;
+  color: white;
+}
+
+.cardBack a {
+  margin-top: 1rem;
+  color: white;
+  font-weight: bold;
+  text-decoration: underline;
+}
