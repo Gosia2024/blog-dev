@@ -1,28 +1,40 @@
 .header {
-  /* Make the header stick to the top of the page when scrolling */
-  position: sticky;
-  top: 0;
+  position: relative; /* needed for ::after positioning */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #4f4352;
+  padding: 1rem 2rem;
+}
 
-  /* Ensure the header stays above other elements */
-  z-index: 1000;
 
-  /* Background and basic styling */
-  background: #2e8555;
-  padding: 1rem;
 
-  /* Add a small shadow to visually separate it from the content */
-  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+.brand {
+  /* Align logo and title text next to each other */
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 90px;
+  margin-right: 1rem;
+}
+
+.title {
+  color: white;
+  font-weight: bold;
+  font-size: 1.3rem;
 }
 
 .nav {
-  /* Center the navigation links horizontally and add space between them */
+  /* Center navigation links in the header */
+  flex: 1; /* allows nav to expand between brand and right section */
   display: flex;
-  justify-content: center;
-  gap: 2rem;
+  justify-content: center; /* centers the links */
+  gap: 2rem; /* space between links */
 }
 
 .nav a {
-  /* Style the links inside the navbar */
   color: white;
   text-decoration: none;
   font-weight: bold;
@@ -30,6 +42,9 @@
 }
 
 .nav a:hover {
-  /* Add underline effect when hovering a link */
   text-decoration: underline;
+}
+
+.right {
+  /* Placeholder if you want to add something on the right side later */
 }
