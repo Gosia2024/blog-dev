@@ -1,45 +1,42 @@
-import { useEffect, useRef } from 'react';
 import styles from './my-project-highlights.module.css';
 
 export default function MyProjectHighlights() {
-  const videoRef = useRef<HTMLVideoElement>(null);
-
-  useEffect(() => {
-    if (videoRef.current) {
-      videoRef.current.playbackRate = 0.5; // slower playback
-    }
-  }, []);
+  const projects = [
+    { title: 'V-Server Setup', icon: '🖥️', desc: 'Server configuration', link: '#' },
+    { title: 'Baby Tools Shop', icon: '🛍️', desc: 'E-commerce demo', link: '#' },
+    { title: 'WordPress', icon: '🌐', desc: 'Website project', link: '#' },
+    { title: 'Conduit Container', icon: '⚙️', desc: 'Container setup', link: '#' },
+    { title: 'Minecraft Server', icon: '🟢', desc: 'Game server', link: '#' },
+    { title: 'Conduit Deployment', icon: '🚀', desc: 'Deployment pipeline', link: '#' },
+    { title: 'Juice Shop Meister', icon: '🍹', desc: 'Security training', link: '#' },
+    { title: 'Truck Signs API', icon: '🚛', desc: 'API project', link: '#' },
+    { title: 'Docusaurus Portfolio', icon: '🦖', desc: 'This portfolio', link: '#' },
+  ];
 
   return (
     <section id="projects" className={styles.projects}>
-      <video
-        ref={videoRef}
-        autoPlay
-        muted
-        loop
-        playsInline
-        className={styles.video}
-      >
-        <source src="/videos/video.mp4" type="video/mp4" />
-      </video>
+      <h2>📁 My Project Highlights</h2>
+      <p className={styles.subtitle}>
+        A selection of projects I worked on during my DevSecOps course.
+      </p>
 
-      <div className={styles.overlay}></div>
-
-      <div className={styles.content}>
-        <h2>📁 My Project Highlights</h2>
-        <p>Here are some of the projects I worked on during my DevSecOps course.</p>
-        <div className={styles.links}>
-          <a href="#">💻 V-Server Setup</a>
-          <a href="#">🛍️ Baby Tools Shop</a>
-          <a href="#">🌐 Wordpress</a>
-          <a href="#">⚙️ Conduit Container</a>
-          <a href="#">🟩 Minecraft-Server</a>
-          <a href="#">🚀 Conduit Deployment</a>
-          <a href="#">🍹 Juice Shop Meister</a>
-          <a href="#">🚛 Truck Signs API</a>
-          <a href="#">🦖 Docusaurus-Portfolio</a>
-        </div>
+      <div className={styles.grid}>
+        {projects.map((p) => (
+          <div key={p.title} className={styles.card}>
+            <div className={styles.cardInner}>
+              <div className={styles.cardFront}>
+                <div className={styles.icon}>{p.icon}</div>
+                <h3>{p.title}</h3>
+              </div>
+              <div className={styles.cardBack}>
+                <p>{p.desc}</p>
+                <a href={p.link} target="_blank">Open</a>
+              </div>
+            </div>
+          </div>
+        ))}
       </div>
     </section>
   );
 }
+
