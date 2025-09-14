@@ -77,3 +77,16 @@
     transform: rotate(360deg);
   }
 }
+
+.header {
+  position: relative;
+  height: 120px;            
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* ✨ mocny biały cień */
+  box-shadow: 0 0 25px 8px rgba(255, 255, 255, 0.9);
+}
+
