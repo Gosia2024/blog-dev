@@ -45,3 +45,12 @@
     transform: rotate(-360deg); /* 👈 odwrotna strona */
   }
 }
+
+.footer {
+  /* usuń height, flex, justify-content — Docusaurus sam to ustawia */
+
+  /* ✨ mocny biały cień tylko na górze */
+  box-shadow: 0 -8px 25px -5px rgba(255, 255, 255, 0.9);
+  position: relative;
+  z-index: 2;
+}
