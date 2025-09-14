@@ -101,7 +101,8 @@ const config: Config = {
         src: 'img/logo.png',  // <--- ścieżka do pliku w /static/img
     href: '/',             // (opcjonalne) link po kliknięciu
     width: 90,              // (opcjonalnie) rozmiar
-    height: 90
+    height: 90,
+    className:'spinReverse'
       },
       links: [
         {
