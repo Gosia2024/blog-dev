@@ -37,7 +37,7 @@
 }
 
 .logo {
-  height: 60px;
+  height: 100px;
   margin-right: 1rem;
 }
 
@@ -59,4 +59,21 @@
 
 .nav a:hover {
   text-decoration: underline;
+}
+/* 🔁 Obracające się logo */
+.spin {
+  animation: spin 4s linear infinite; /* pełny obrót co 4 sekundy */
+}
+
+.spin:hover {
+  animation-play-state: paused; /* zatrzymanie po najechaniu */
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
 }

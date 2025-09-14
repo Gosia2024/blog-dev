@@ -18,7 +18,11 @@ export default function Header() {
       {/* 🔹 Zawartość menu */}
       <div className={styles.content}>
         <div className={styles.brand}>
-          <img src="./img/logo.png" alt="Logo" className={styles.logo} />
+       <img
+  src="./img/logo.png"
+  alt="Logo"
+  className={`${styles.logo} ${styles.spin}`}
+/>
           <span className={styles.title}>My Portfolio</span>
         </div>
 
