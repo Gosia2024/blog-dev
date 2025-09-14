@@ -1,4 +1,4 @@
-import clsx from 'clsx';
+/*import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
@@ -44,6 +44,31 @@ export default function Home(): JSX.Element {
       <main>
         <HomepageFeatures />
       </main>
+    </Layout>
+  );
+}
+*/
+import Layout from '@theme/Layout';
+
+import Header from '../components/header';
+import Hero from '../components/hero';
+import MySkills from '../components/my-skills';
+import MyProjectHighlights from '../components/my-project-highlights';
+import Contact from '../components/contact';
+import Footer from '../components/footer';
+
+
+export default function Home(): JSX.Element {
+  return (
+    <Layout
+      title="My Portfolio"
+      description="This is my personal portfolio built with Docusaurus">
+      <Header />
+      <Hero />
+      <MySkills />
+      <MyProjectHighlights />
+      <Contact />
+      <Footer />
     </Layout>
   );
 }
