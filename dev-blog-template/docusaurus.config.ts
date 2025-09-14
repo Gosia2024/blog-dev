@@ -145,7 +145,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Gosia. Built with Docusaurus and 💚.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Gosia. Built with Docusaurus and ❤️.`,
     },
     prism: {
       theme: prismThemes.github,
