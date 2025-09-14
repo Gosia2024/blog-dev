@@ -1,0 +1,35 @@
+.header {
+  /* Make the header stick to the top of the page when scrolling */
+  position: sticky;
+  top: 0;
+
+  /* Ensure the header stays above other elements */
+  z-index: 1000;
+
+  /* Background and basic styling */
+  background: #2e8555;
+  padding: 1rem;
+
+  /* Add a small shadow to visually separate it from the content */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.nav {
+  /* Center the navigation links horizontally and add space between them */
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.nav a {
+  /* Style the links inside the navbar */
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.nav a:hover {
+  /* Add underline effect when hovering a link */
+  text-decoration: underline;
+}
