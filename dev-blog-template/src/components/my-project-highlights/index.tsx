@@ -2,15 +2,15 @@ import styles from './my-project-highlights.module.css';
 
 export default function MyProjectHighlights() {
   const projects = [
-    { title: 'V-Server Setup', icon: '🖥️', desc: 'Server configuration', link: '#' },
-    { title: 'Baby Tools Shop', icon: '🛍️', desc: 'E-commerce demo', link: '#' },
-    { title: 'WordPress', icon: '🌐', desc: 'Website project', link: '#' },
-    { title: 'Conduit Container', icon: '⚙️', desc: 'Container setup', link: '#' },
-    { title: 'Minecraft Server', icon: '🟢', desc: 'Game server', link: '#' },
-    { title: 'Conduit Deployment', icon: '🚀', desc: 'Deployment pipeline', link: '#' },
-    { title: 'Juice Shop Meister', icon: '🍹', desc: 'Security training', link: '#' },
-    { title: 'Truck Signs API', icon: '🚛', desc: 'API project', link: '#' },
-    { title: 'Docusaurus Portfolio', icon: '🦖', desc: 'This portfolio', link: '#' },
+    { title: 'V-Server Setup', icon: '🖥️', desc: 'Server configuration', link: 'http://49.13.227.133' },
+    { title: 'Baby Tools Shop', icon: '🛍️', desc: 'E-commerce demo', link: 'http://49.13.227.133:8081' },
+    { title: 'WordPress', icon: '🌐', desc: 'Website project', link: 'http://49.13.227.133:8080' },
+    { title: 'Conduit Container', icon: '⚙️', desc: 'Container setup', link: 'http://49.13.227.133:8888' },
+    { title: 'Minecraft Server', icon: '🟢', desc: 'Game server', link: 'http://49.13.227.133:8000' },
+    { title: 'Conduit Deployment', icon: '🚀', desc: 'Deployment pipeline', link: 'http://49.13.227.133:8282' },
+    { title: 'Juice Shop Meister', icon: '🍹', desc: 'Security training', link: 'http://49.13.227.133:8025' },
+    { title: 'Truck Signs API', icon: '🚛', desc: 'API project', link: 'http://49.13.227.133:8020/admin' },
+    { title: 'Docusaurus Portfolio', icon: '🦖', desc: 'This portfolio', link: 'http://49.13.227.133' },
   ];
 
   return (
@@ -30,7 +30,7 @@ export default function MyProjectHighlights() {
               </div>
               <div className={styles.cardBack}>
                 <p>{p.desc}</p>
-                <a href={p.link} target="_blank">Open</a>
+                <a href={p.link} target="_blank" rel="noopener noreferrer">Open</a>
               </div>
             </div>
           </div>
@@ -39,4 +39,3 @@ export default function MyProjectHighlights() {
     </section>
   );
 }
-
