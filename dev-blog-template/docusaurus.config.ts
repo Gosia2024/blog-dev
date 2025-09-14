@@ -136,7 +136,11 @@ const config: Config = {
             {
               label: 'GitHub',
               href: 'https://github.com/facebook/docusaurus',
-            }
+            },
+            {
+          label: 'My Portfolio',                     // 👈 Twój nowy link
+          href: 'http://malgorzata-lingenfelder.de',               // 👈 adres Twojej strony na FTP
+        },
           ],
         },
       ],
