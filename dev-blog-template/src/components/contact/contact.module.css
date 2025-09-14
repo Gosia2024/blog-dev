@@ -2,7 +2,7 @@
   position: relative;
   height: 100vh;
   overflow: hidden;
-  color: white;
+  color: rgb(83, 78, 78);
   text-align: center;
 }
 
@@ -14,7 +14,7 @@
   height: 100%;
   object-fit: cover;       /* wypełnia cały ekran */
   z-index: -1;              /* ustawia film w tle */
-  filter: brightness(0.4);  /* lekko przyciemnia film */
+ /* filter: brightness(0.4);  /* lekko przyciemnia film */
 }
 
 .content {
@@ -34,7 +34,7 @@
 }
 
 .links a {
-  color: #fff;
+  color: #888181;
   font-size: 1.2rem;
   text-decoration: none;
   font-weight: bold;
@@ -63,7 +63,7 @@
 }
 
 .links a {
-  color: #fff;
+  color: #7c7878;
   font-size: 1.1rem;
   text-decoration: none;
   font-weight: bold;
