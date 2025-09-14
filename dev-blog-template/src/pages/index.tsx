@@ -48,6 +48,7 @@ export default function Home(): JSX.Element {
   );
 }
 */
+/*import React from 'react';
 import Layout from '@theme/Layout';
 
 import Header from '../components/header';
@@ -55,7 +56,7 @@ import Hero from '../components/hero';
 import MySkills from '../components/my-skills';
 import MyProjectHighlights from '../components/my-project-highlights';
 import Contact from '../components/contact';
-import Footer from '../components/footer';
+
 
 
 export default function Home(): JSX.Element {
@@ -68,7 +69,31 @@ export default function Home(): JSX.Element {
       <MySkills />
       <MyProjectHighlights />
       <Contact />
-      <Footer />
+     
+    </Layout>
+  );
+}*/
+import React from 'react';
+import Layout from '@theme/Layout';
+
+
+import Header from '../components/header';
+import Hero from '../components/hero';
+import MySkills from '../components/my-skills';
+import MyProjectHighlights from '../components/my-project-highlights';
+import Contact from '../components/contact';
+
+export default function Home() {
+  return (
+    <Layout
+      title="My Portfolio"
+      description="This is my personal portfolio built with Docusaurus"
+    >
+      <Header />
+      <Hero />
+      <MySkills />
+      <MyProjectHighlights />
+      <Contact />
     </Layout>
   );
 }

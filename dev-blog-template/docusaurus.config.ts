@@ -97,6 +97,12 @@ const config: Config = {
     },
     footer: {
       style: 'dark',
+      logo: {
+        src: 'img/logo.png',  // <--- ścieżka do pliku w /static/img
+    href: '/',             // (opcjonalne) link po kliknięciu
+    width: 90,              // (opcjonalnie) rozmiar
+    height: 90
+      },
       links: [
         {
           title: 'Docs',
@@ -134,7 +140,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Sven Patrick Meier (spmse). Built with Docusaurus and 💚.`,
+      copyright: `Copyright © ${new Date().getFullYear()} Gosia. Built with Docusaurus and 💚.`,
     },
     prism: {
       theme: prismThemes.github,

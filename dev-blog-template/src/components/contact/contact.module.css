@@ -43,3 +43,32 @@
 .links a:hover {
   text-decoration: underline;
 }
+
+
+
+.content {
+  position: absolute;
+  top: 2rem;         /* odstęp od góry */
+  right: 2rem;       /* odstęp od prawej */
+  z-index: 1;
+  text-align: right; /* wyrównanie tekstu do prawej */
+  max-width: 400px;
+}
+
+.links {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end; /* linki przesunięte do prawej */
+  gap: 1.5rem;
+}
+
+.links a {
+  color: #fff;
+  font-size: 1.1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}
