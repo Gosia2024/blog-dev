@@ -3,7 +3,9 @@ name: Deploy Docusaurus site to Pages
 on:
   push:
     branches: [ "portfolio" ]  # 🔹 Run this workflow only when code is pushed to the "portfolio" branch
-
+permissions:
+  contents: write
+  pages: write
 jobs:
   deploy:
     runs-on: ubuntu-latest      # 🔹 Use the latest Ubuntu virtual machine as the build environment
