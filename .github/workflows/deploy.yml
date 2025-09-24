@@ -26,6 +26,7 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./build
+          publish_branch: portfolio
         # 🔹 Step 5: Deploy the contents of the /build folder to GitHub Pages
         #    This action pushes the build output to the branch set in your docusaurus.config.ts (deploymentBranch)
 
